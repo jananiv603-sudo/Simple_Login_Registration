@@ -31,19 +31,19 @@ The Simple Login & Registration System is a web-based application that allows us
 
 ### 1. Login Page
 
-![Login Page](screenshots/login.jpeg)
+📸 [View Login Page Screenshot](screenshots/login.jpeg)
 
 ### 2. Welcome Dashboard
 
-![Welcome Dashboard](screenshots/dashboard.jpeg)
+📸 [View Welcome Dashboard Screenshot](screenshots/dashboard.jpeg)
 
 ### 3. Logout Confirmation
 
-![Logout Confirmation](screenshots/logout.jpeg)
+📸 [View Logout Confirmation Screenshot](screenshots/logout.jpeg)
 
 ### 4. Registration Page
 
-![Registration Page](screenshots/register.jpeg)
+📸 [View Registration Page Screenshot](screenshots/register.jpeg)
 
 ## How to Run
 
